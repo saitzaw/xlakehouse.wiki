@@ -1,6 +1,7 @@
 Welcome to the finops wiki!
 - [System requirement](https://github.com/saitzaw/finops/wiki/System-requirement)
-- Installation guide 
+- [Installation guide](https://github.com/saitzaw/finops/wiki/Installation-guide)
+- GNU/Linux basic
 - PostgreSQL installation 
 - Python installation 
 - DBT installation 
